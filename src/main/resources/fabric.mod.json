@@ -1,0 +1,43 @@
+{
+	"schemaVersion": 1,
+	"id": "xaeroworldmap_zhcn",
+	"version": "${version}",
+	"name": "Xaero Maps Simplified Chinese Translation Patch",
+	"description": "为 Xaero's Minimap 与 Xaero's World Map 提供完整简体中文汉化。基于「狐狸小可爱的窝」现有汉化包整理，并补全所有缺失翻译。\n\n本补丁为纯语言文件模组，无需额外配置，安装后即可在简体中文语言环境下查看完整界面。",
+	"authors": [
+		"狐狸小可爱的窝（原汉化包）",
+		"本补丁整理：DSH-Go 工作区"
+	],
+	"contact": {
+		"homepage": "https://github.com/FabricMC/fabric-example-mod",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/xaeroworldmap_zhcn/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.example.XaeroZhCnMod"
+		],
+		"client": [
+			"com.example.client.XaeroZhCnClient"
+		]
+	},
+	"mixins": [
+		"xaeroworldmap_zhcn.mixins.json",
+		{
+			"config": "xaeroworldmap_zhcn.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"recommends": {
+		"xaeroworldmap": "*",
+		"xaerominimap": "*"
+	}
+}
